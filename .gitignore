@@ -5,3 +5,6 @@ __pycache__/
 
 # Project spec (kept local)
 US_Stock_Dashboard_SPEC.md
+
+# Local tool settings
+.claude/
