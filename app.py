@@ -37,7 +37,7 @@ SYSTEM_PROMPT = (
 )
 
 
-# ---------- Left box: intraday prices ----------
+# Left box: intraday prices
 
 @st.cache_data(ttl=60, show_spinner="Fetching prices...")
 def get_intraday(ticker):
@@ -103,7 +103,7 @@ def show_intraday(ticker):
                f"fetched at {fetched_at:%I:%M:%S %p} IST.{market_note}")
 
 
-# ---------- Right box: stock chatbot ----------
+# Right box: stock chatbot
 
 @st.cache_data
 def load_daily():
@@ -189,10 +189,10 @@ def show_message(message):
                 st.text(message["facts"])
 
 
-# ---------- The page ----------
+# The page
 
 st.set_page_config(page_title="US Stock Dashboard", page_icon="📈", layout="wide")
-st.title("📈 US Stock Dashboard")
+st.title("US Stock Dashboard")
 st.caption("Live intraday prices and a chatbot for 6 US-listed stocks. "
            "Based on past prices only, not financial advice.")
 
