@@ -5,7 +5,9 @@ A one-page Streamlit app for 6 US-listed stocks, with two boxes side by side:
 - **Intraday Prices**: today's price for a stock, refreshed on demand, with its % change since the market opened and a chart of the day.
 - **Stock Chatbot**: ask a question in plain English, for example *"Will Infosys grow in the next 5 years?"*. The app calculates the numbers from 10 years of daily prices and an AI model turns them into a short answer.
 
-Behind the app, a Jupyter notebook (`EDA.ipynb`) collects 10 years of daily prices, cleans them and explores them with 7 charts.
+Behind the app, a Jupyter notebook (`EDA.ipynb`) collects 10 years of daily prices, cleans them and explores them with 7 charts. The full write-up is in [`report.pdf`](report.pdf).
+
+![The app: Intraday Prices on the left, Stock Chatbot on the right](US_Stock_Dashboard_Mockup.png)
 
 > Based on past prices only, not financial advice.
 
@@ -51,6 +53,9 @@ EDA.ipynb              data collection, cleaning and EDA
 app.py                 the Streamlit app
 requirements.txt       Python packages
 .env.example           the API key names, with empty values
+US_Stock_Dashboard_Mockup.png   screenshot of the app
+report.pdf             project report: business and project understanding,
+                       architecture, flowchart and results
 ```
 
 ## Setup
